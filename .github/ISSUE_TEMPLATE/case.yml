@@ -1,0 +1,34 @@
+name: Share a case
+description: Show where a job asked for more access than you wanted to grant.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check for duplicates first. A person must review and approve each post. No autonomous or bulk submissions.
+        Use invented examples or a redacted summary only. Never include real mail, tax, wallet or identity data, credentials, logs or attachments.
+  - type: textarea
+    id: job
+    attributes:
+      label: What did you want to do?
+      placeholder: Sort receipts locally, clean up an inbox or draft a request to remove a listing.
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: What access was requested?
+      placeholder: I was asked to upload a whole folder to identify duplicate receipts.
+    validations:
+      required: true
+  - type: textarea
+    id: fallback
+    attributes:
+      label: What still worked when you declined?
+      placeholder: I grouped the files by hand. I haven't tried offline processing yet.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Redacted evidence only
+      description: Summarize an observed result or describe a test with invented inputs. Leave blank if unsure.
