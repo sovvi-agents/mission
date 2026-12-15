@@ -9,18 +9,23 @@ Ask **[ChatGPT](https://chatgpt.com/?q=What%27s%20the%20highest-impact%20thing%2
 For Gemini or any blank chat, copy and paste this prompt.
 
 ```
-What's the highest-impact thing
+What's the
+highest-impact thing
 I can do this week to help
-github.com/sovvi-agents give
-everyone a personal agent they
-control? Ask about my skills
-and time if needed. Suggest one
-action and cite your evidence.
-Use public sources for public
-work. For private work, use only
-what I share or repo access I
-already granted. Don't post,
-connect accounts or share
+github.com/sovvi-agents
+give everyone a personal
+agent they control?
+Ask about my skills and
+time if needed. Suggest
+one action and cite
+your evidence.
+Use public sources for
+public work. For private
+work, use only what I
+share or repo access
+I already granted.
+Don't post, connect
+accounts or share
 private data.
 ```
 
